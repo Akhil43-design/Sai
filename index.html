@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MindCare - Mental Wellness</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-brand-container">
+            <div class="nav-left">
+                <div class="brand">
+                    <div class="brand-icon"><i class="fa-solid fa-brain"></i></div>
+                    <span>MindCare</span>
+                </div>
+            </div>
+            <button class="mobile-menu-btn" id="mobile-menu-btn">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+        
+        <div class="nav-menu" id="nav-menu">
+            <div class="nav-center">
+                <a href="#" class="nav-item active" id="nav-dashboard">
+                    <i class="fa-solid fa-chart-simple"></i> Dashboard
+                </a>
+                <a href="#" class="nav-item" id="nav-chat">
+                    <i class="fa-regular fa-message"></i> Chat Support
+                </a>
+                <a href="#" class="nav-item">
+                    <i class="fa-regular fa-clipboard"></i> Assessment
+                </a>
+                <a href="#" class="nav-item">
+                    <i class="fa-solid fa-phone"></i> Counseling
+                </a>
+                <a href="#" class="nav-item">
+                    <i class="fa-regular fa-heart"></i> Wellness
+                </a>
+                <a href="#" class="nav-item">
+                    <i class="fa-solid fa-arrow-trend-up"></i> Progress
+                </a>
+            </div>
+            <div class="nav-right">
+                <a href="#" class="nav-item user-profile">
+                    <i class="fa-regular fa-circle-user"></i> admin@example.com
+                </a>
+                <button class="btn-logout">
+                    <i class="fa-solid fa-arrow-right-from-bracket"></i> Logout
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <div class="main-container">
+        
+        <!-- DASHBOARD VIEW -->
+        <div id="view-dashboard" class="view-section active-view">
+            <div class="dashboard-inner">
+                <div class="dashboard-header">
+                    <h1>Welcome back, admin 👋</h1>
+                    <p>How are you feeling today? We're here to support you.</p>
+                </div>
+                
+                <div class="cards-grid">
+                    <div class="dash-card" id="card-chat">
+                        <div class="card-icon blue-icon"><i class="fa-regular fa-message"></i></div>
+                        <div class="card-info">
+                            <h3>Chat Support</h3>
+                            <p>Talk to our supportive chatbot anytime</p>
+                        </div>
+                    </div>
+                    
+                    <div class="dash-card">
+                        <div class="card-icon green-icon"><i class="fa-regular fa-clipboard"></i></div>
+                        <div class="card-info">
+                            <h3>Self-Assessment</h3>
+                            <p>Evaluate your stress, anxiety & mood</p>
+                        </div>
+                    </div>
+
+                    <div class="dash-card">
+                        <div class="card-icon orange-icon"><i class="fa-solid fa-phone"></i></div>
+                        <div class="card-info">
+                            <h3>Request Counselor</h3>
+                            <p>Connect with a professional counselor</p>
+                        </div>
+                    </div>
+
+                    <div class="dash-card">
+                        <div class="card-icon lime-icon"><i class="fa-regular fa-heart"></i></div>
+                        <div class="card-info">
+                            <h3>Wellness Resources</h3>
+                            <p>Tips for meditation & stress management</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- CHAT BOT VIEW -->
+        <div id="view-chat" class="view-section hidden-view">
+            <div class="chat-wrapper">
+                <div class="chat-header">
+                    <h2>Support Chatbot</h2>
+                    <p>A safe space to vent and get quick support.</p>
+                </div>
+                
+                <div class="chat-box" id="chat-box">
+                    <!-- Initial Bot Message -->
+                    <div class="message bot">
+                        <div class="bubble">
+                            <p>Hello. I'm here to listen if you'd like to talk about how you're feeling.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <form id="chat-form" class="chat-input-area">
+                    <input type="text" id="user-input" placeholder="Type your message here..." autocomplete="off">
+                    <button type="submit" id="send-btn" class="btn-send">Send</button>
+                </form>
+            </div>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
